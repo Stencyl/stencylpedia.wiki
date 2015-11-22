@@ -1,4 +1,4 @@
-# Welcome to the Editable stencylpedia on Github! 
+# Welcome to the Editable Stencylpedia on Github! 
 
 # Stencylpedia
 
